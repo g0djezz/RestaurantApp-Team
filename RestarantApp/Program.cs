@@ -46,6 +46,8 @@ namespace RestaurantApp
 
             double rate;
 
+
+
             // Check rating
             if (double.TryParse(input, out rate) && rate >= 0 && rate <= 5)
             {
